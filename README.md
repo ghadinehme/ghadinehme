@@ -41,7 +41,7 @@ Coding agents design robots from standard parts, and we build and test them for 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://ghadinehme.com/stepcad.github.io/"><img src="https://raw.githubusercontent.com/ghadinehme/StepCAD/main/assets/showcase.png" width="100%" alt="StepCAD" /></a>
+<a href="https://ghadinehme.com/stepcad.github.io/"><img src="https://raw.githubusercontent.com/ghadinehme/ghadinehme/main/assets/stepcad_motor.gif" width="100%" alt="StepCAD" /></a>
 
 ### 🧊 StepCAD &nbsp;<img src="https://img.shields.io/badge/NeurIPS-2026-7c3aed?style=flat-square" />
 Mesh to **editable** CAD: an LLM policy writes CadQuery code step by step, and geometry-guided search fixes it along the way. Comes with **ARCADE**, a dataset of 3.5M executable CAD programs.
