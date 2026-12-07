@@ -75,7 +75,7 @@ Parameter-controlled 3D generation: edit shapes through named parameters, learne
 <tr>
 <td colspan="2" valign="top">
 
-<a href="https://ghadinehme.com/cadfit.github.io/"><img src="https://raw.githubusercontent.com/ghadinehme/CADFit/main/assets/showcase.png" width="100%" alt="CADFit" /></a>
+<a href="https://ghadinehme.com/cadfit.github.io/"><img src="https://raw.githubusercontent.com/ghadinehme/ghadinehme/main/assets/cadfit_mesh2cad.gif" width="100%" alt="CADFit" /></a>
 
 ### 📐 CADFit &nbsp;<img src="https://img.shields.io/badge/ICML-2026-0ea5e9?style=flat-square" />
 Precise mesh to CAD with hybrid optimization, producing clean, editable CadQuery models.
